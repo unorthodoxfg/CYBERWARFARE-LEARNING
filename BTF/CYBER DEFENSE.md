@@ -1,8 +1,9 @@
-# CYBER DEFENSE
-Next room: [[CYBER OPERATIONS.md]] 
 ---
 type: BTF
 ---
+# CYBER DEFENSE
+Next room: [[CYBER OPERATIONS.md]] 
+
 Cyber defense is the strategy or a practice protect IT infrastructure from malicious intrusion\
 Encompasses with a variety of pratices,technology and process designed to safeguard digital asset\
 Aim to safeguard confidentiality,integrity and avaibality\

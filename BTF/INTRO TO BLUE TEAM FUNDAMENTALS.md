@@ -1,8 +1,10 @@
-# INTRO TO BLUE TEAM FUNDAMENTALS
-Next room: [[CYBER DEFENSE.md]] 
 ---
 type: BTF
 ---
+
+# INTRO TO BLUE TEAM FUNDAMENTALS
+Next room: [[CYBER DEFENSE.md]] 
+s
 
 **IMPORTANCE OF BLUE TEAM**\
 Bluteam cybersecurity have been designed in a way user can easily understand the cyber defense operation on their day to day basics.

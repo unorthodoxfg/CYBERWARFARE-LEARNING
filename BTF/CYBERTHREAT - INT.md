@@ -1,2 +1,6 @@
+---
+type: BTF
+---
+
 # CYBERTHREAT & INT
 
