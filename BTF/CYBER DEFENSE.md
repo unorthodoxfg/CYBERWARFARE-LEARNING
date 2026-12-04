@@ -1,173 +1,287 @@
 ---
 type: BTF
 ---
-# CYBER DEFENSE
-Next room: [[CYBER OPERATIONS.md]] 
 
-Cyber defense is the strategy or a practice protect IT infrastructure from malicious intrusion\
-Encompasses with a variety of pratices,technology and process designed to safeguard digital asset\
-Aim to safeguard confidentiality,integrity and avaibality\
-Taking proactive or a reactive measures to anticpate,prevent,detect & respond to cyber threats
+# Cyber Defense
 
-**Proactive Cyber Defense**\
-1.Process of identifying and prevent cyber attack before sucessfuly exploited.\
-2.Involve implement multiple security measure to secure system,network and data.\
-3.Reduce  likelihood of succesful cyber attack.\
-4.Security Operation Center,Risk Assesment,Security Tools & Technology
+**Next room:** [[CYBER OPERATIONS.md]]
 
-**Reactive Cyber Defence**\
-1.Investigative method typically used for compromise analysis scenarios.\
-2.These approach will be followed when an enteprise is been compromised.\
-3.The security team proceed investigating to determine the root cause of triggered incident.\
-4.Digital Forensic,Incident & Response,Threat Intelligence,Threat Hunting,Malware Analysis
+## 1. Overview
 
-**CIA : CONFIDENTIALITY INTEGRITY AVAILABILITY**\
-three main objective of security.\
-used to design,implement and evaluate the security policy and practices.\
+Cyber defense is the practice of protecting IT infrastructure from malicious intrusion and compromise.
 
-Confidentiality : Process of protect digital asset from an anauthorized user.\
-Integrity       : Process of protecting digital asset from unauthorized modification or tampering.\
-Availability    : Process of maintain constant avaible of information to an authorized user.
+It combines policies, processes, technologies, and personnel to:
 
-**Overview of Enteprise Security**\
-Access control,Network Security,Endpoint Security,Data Security,Physical Security,Application Security,Vulnerability Management
+- Protect digital assets.
+- Preserve confidentiality, integrity, and availability.
+- Prevent, detect, respond to, and recover from cyber threats.
+- Support proactive and reactive security activities.
 
-![alt text](screenshot/image.png)
+## 2. Types of Cyber Defense
 
-**Important of Cyber Defense**
-- Cyber defense is of paramount importance in today's interconnected and digitally dependent world on IT infrastructure
-- We aware that the organisation store a vast amounts of sensitive and confidential data, including customer information,financial records, and intellectual property
-- Improper or uneffective cyer defense will lead us with a sensitive data breaches
-- Compromised reputation can have long-lasting business consequences,impact working production of Business Continuity,financial os and Compliance with Regualtions
+### Proactive Cyber Defense
 
-**Example**
+Proactive cyber defense aims to prevent or stop attacks before they successfully compromise an organization.
 
-1.Uber Data Breach\
-The attacker can successfully compromise an Uber’s IT environment via gaining access to credentials to Uber’s VPN infrastructure.
-- Credential extracted via dark web
-- MFA spam for VPN Authentication
-- Internal scanning
-- Sensitive file discovery
-- Privilege escalation
+- Identifies and reduces vulnerabilities.
+- Implements layered security controls.
+- Reduces the likelihood and impact of successful attacks.
+- Examples: security operations center (SOC), risk assessment, and security tools and technologies.
 
-2.OKTA Data Breach\
-The attacker can successfully extract an session & cookies from a compromised third party entity.\
-By the result of the attack OKTA experienced down fall of shares upto 11.5%.
-- Attacker compromised an okta employee or a third party entity
-- By the result of the attack OKTA experienced down fall of shares upto 11.5%.
-- HAR File access
-- Extracting sessions & cookies
+### Reactive Cyber Defense
 
-**Red Teaming**
-- commonly used in the context of cybersecurity to identify and mitigate vulnerabilities in an organization's IT infrastructure and data protection measures.
-- strategic process used to evaluate and improve an organization's security, decision-making by simulating adversarial attacks and threats.
-- structured and strategic approach used to assess and improve an organization's security\
-1.identfy vulnerabilities\
-2.attack simulation\
-3.improve security measures\
-4.evaluate security controls\
+Reactive cyber defense investigates and responds after a compromise or security incident.
 
-**Blue Teaming**
-- responsible for defending an organization system and network against external/internal attack
-- primarily concerned eith proactive or reactive security measures,monitoring,incident detection,response,and maintain an organization security posture
-- continuous monitoring, incident detection, incident response, security improvement
+- Determines how an incident occurred.
+- Identifies the root cause and affected systems.
+- Contains threats and restores normal operations.
+- Examples: digital forensics, incident response, threat intelligence, threat hunting, and malware analysis.
 
-**Purple Teaming**
-- cybersecurity exercise or testing methododlogy that combines element of both red and blue team
-- enchance organization cybersecurity by fostering collaboration between red and blue team
-- focus on continous improvement and learning
-- continous improvement, breach attack asimulation, scenario based testinng, realistic assesment, reporting
+## 3. CIA Triad
 
-**Roles & Responsibilities**
+The CIA triad defines three core objectives of information security and is used to design, implement, and evaluate security policies.
 
-![alt text](screenshot/image1.png)
+| Objective | Definition |
+| --- | --- |
+| **Confidentiality** | Prevent unauthorized access to digital assets and sensitive information. |
+| **Integrity** | Prevent unauthorized modification or tampering with digital assets and information. |
+| **Availability** | Ensure authorized users can access information and systems when needed. |
 
-The role hierarchy in cyber defense varies across
-organizations, and the specific titles and responsibilities
-may differ. However, in a typical cyber security hierarchy,
-you may find the following roles, organized in a
-hierarchical structure based on increasing levels of
-responsibility and expertise:
+## 4. Enterprise Security
 
---Entry Level Position--
-1. Security Analyst (Tier 1)
-- responsible for foundational task in cybersecurity
-- starting point for individual enter the field
-- log monitoring,alert investigation,security reporting,basic security analysis
+A complete enterprise security program should cover:
 
---Mid Level Position--
-1. Security Analyst (Tier 2)
-- conduct more advanced analysis
-- investigate security accident
-- assist in incident response
+- Access control
+- Network security
+- Endpoint security
+- Data security
+- Physical security
+- Application security
+- Vulnerability management
 
-2. Security Engineer
-- Design, implement and manage security infrastructure and solution
-- investigation and analysis,incident triage,documentation,security infrastructure design 
+![Enterprise security overview](screenshot/image.png)
 
---Senior Level Position--
-1. Security Manager
-- manage a team of security profesional
-- oversees day to day operations
-- ensure compliance with security policies
+## 5. Importance of Cyber Defense
 
-2. Security Consultant
-- offer expert advice on cyber strategies
-- conduct security assesments
-- provides guidance on risk management
+Cyber defense is essential because organizations rely on interconnected IT systems and store large volumes of sensitive information, including:
 
-3. Security Analyst
-- provide expertise in threat intelligence
-- lead advanced investigation
-- guide incident response report
-- team management, fine tuning alert & incident, Client engagement
+- Customer information
+- Financial records
+- Intellectual property
+- Authentication credentials
+- Internal business data
 
-**Cyber Security Framework**
+Ineffective cyber defense can result in:
 
-1. NIST
-- stand for National Institute of Standard and Technology
-- set of guidelines, best of practices and standard developed
-- help organizations manage and improve cybersecurity posture
-- provides risk based approach to cybersecurity 
-- designed to be flexible,scalable and applicable across various industries
-- consist 5 core : function,identify,protect,detect,respond and recover
+- Data breaches
+- Loss of customer trust
+- Damage to organizational reputation
+- Disruption to business operations
+- Financial loss
+- Regulatory and compliance violations
+- Failure to meet business continuity objectives
 
---Identify--
-- identify and determine business model and its working
-- understand the business context will help prioritize its effort
-- consistent with its risk management strategy and business needs
-- asset management : develop  and maintain an inventory of information system & asset
-- business environment : understan dthe organization mission,objectives,stakeholder,risk tolerance
-- governance : establish and maintain an effective governance structure to manage and oversee cybersecurity risks.
+## 6. Breach Examples
 
---Protect--
-- implement protective security measures
-- implementing such function which increase the ability to limit or contain the impact of a potential malicious attack
-- access control : limit and monitor access to system and data based on business and security requirements
-- awareness and training : provide employee with cybersecurity awareness and training and education
-- data security : implement measures to protect data, including encryption and data loss prevention
-- information protection process and procedures : develop and enforce policies and procedures for information protection
-- physical security : secure physical access to facilities,system and equipment
+### Uber Data Breach
 
---Detect--
-- implement logging & monitoring technology to detect unauthorized personel access
-- implement such function which increase the ability of timely discovery of cybersecurity
-- anomalies and event : implement processes and technologies to detect unusual activites and event
-- security continous monitoring : continously monitor system and network for security event & incident
-- detection process : develop and maintain processes to identify and respond to security incidents
+Attackers gained access to Uber's IT environment by compromising credentials used for the organization's VPN infrastructure.
 
---Respond--
-- implement plan for cyber resilience and ensure business continuity
-- increse business continuity in the event of a cyberattack,security breach and cybersecurity event
-- recovery planning - develop and implement plan for system and data recovery
-- improvement : identify lessons learned from incident to improve recovery capabilities
-- communications : communicate with stakeholder an dcoordinate recovery effect
-- documentation : document the recovery process and incorporate improvement into future plan
+The attack involved:
 
+1. Extracting credentials from the dark web.
+2. Using MFA fatigue or spam to obtain VPN authentication.
+3. Scanning the internal network.
+4. Discovering sensitive files.
+5. Escalating privileges.
 
+### Okta Data Breach
 
+Attackers compromised a third-party entity and extracted session cookies and authentication information.
 
+The attack involved:
 
+1. Compromising an Okta employee or a third-party entity.
+2. Obtaining a HAR file containing session and authentication data.
+3. Extracting session cookies.
+4. Causing a reported decrease of approximately 11.5% in Okta's share value.
 
+## 7. Security Team Models
 
+### Red Team
 
+The red team evaluates an organization's defenses by simulating adversarial attacks.
+
+Responsibilities include:
+
+- Identifying vulnerabilities.
+- Testing security controls.
+- Simulating real-world attacks.
+- Demonstrating areas for improvement.
+
+### Blue Team
+
+The blue team defends the organization against external and internal threats.
+
+Responsibilities include:
+
+- Continuous monitoring
+- Incident detection
+- Incident response
+- Threat investigation
+- Security posture improvement
+- Proactive and reactive security operations
+
+### Purple Team
+
+Purple teaming combines the skills of red and blue teams to improve security testing and defense.
+
+It focuses on:
+
+- Collaboration between offensive and defensive security teams.
+- Continuous improvement.
+- Breach and attack simulation.
+- Scenario-based testing.
+- Realistic security assessments.
+- Reporting and remediation.
+
+## 8. Roles and Responsibilities
+
+The exact role hierarchy varies between organizations, but a typical cybersecurity structure is organized by responsibility and expertise.
+
+![Cybersecurity role hierarchy](screenshot/image1.png)
+
+### Entry-Level Positions
+
+#### Security Analyst — Tier 1
+
+- Performs foundational cybersecurity tasks.
+- Monitors and reviews logs.
+- Investigates alerts.
+- Creates security reports.
+- Performs basic security analysis.
+
+### Mid-Level Positions
+
+#### Security Analyst — Tier 2
+
+- Conducts advanced security analysis.
+- Investigates security incidents.
+- Supports incident response activities.
+- Performs incident triage and documentation.
+
+#### Security Engineer
+
+- Designs, implements, and manages security infrastructure.
+- Troubleshoots security solutions.
+- Improves security controls and architecture.
+- Maintains security technologies.
+
+### Senior-Level Positions
+
+#### Security Manager
+
+- Manages the security team.
+- Oversees daily security operations.
+- Implements and maintains security policies.
+- Ensures compliance requirements are met.
+
+#### Security Consultant
+
+- Advises organizations on cybersecurity strategy.
+- Conducts security assessments.
+- Provides guidance on risk management.
+- Recommends security improvements.
+
+#### Senior Security Analyst
+
+- Leads advanced investigations.
+- Provides threat intelligence expertise.
+- Guides incident response activities.
+- Produces incident reports.
+- Fine-tunes alerts and detections.
+- Manages team activities.
+- Engages with clients or stakeholders.
+
+## 9. Cybersecurity Frameworks
+
+### NIST Cybersecurity Framework
+
+The National Institute of Standards and Technology (NIST) Cybersecurity Framework provides guidelines, standards, and best practices for managing cybersecurity risk.
+
+Key characteristics:
+
+- Uses a risk-based approach.
+- Supports continuous improvement.
+- Is flexible and scalable.
+- Applies across industries and organization sizes.
+
+The framework contains five core functions:
+
+1. Identify
+2. Protect
+3. Detect
+4. Respond
+5. Recover
+
+## 10. NIST Core Functions
+
+### Identify
+
+Develop organizational understanding to manage cybersecurity risk to systems, assets, data, and capabilities.
+
+- Identify and document the organization's business model and operations.
+- Understand the business context and prioritize cybersecurity activities.
+- Align security efforts with risk tolerance and business needs.
+
+Key areas include:
+
+- **Asset Management:** Maintain an inventory of information systems and assets.
+- **Business Environment:** Understand the organization's mission, objectives, stakeholders, and risk tolerance.
+- **Governance:** Establish effective governance for managing cybersecurity risks.
+
+### Protect
+
+Implement safeguards to limit or contain the impact of a potential cybersecurity event.
+
+Key areas include:
+
+- **Access Control:** Limit and monitor access to systems and data based on business and security requirements.
+- **Awareness and Training:** Provide employees with cybersecurity awareness education and training.
+- **Data Security:** Protect data through measures such as encryption and data loss prevention.
+- **Information Protection Processes and Procedures:** Develop and enforce information protection policies and procedures.
+- **Physical Security:** Secure physical access to facilities, systems, and equipment.
+
+### Detect
+
+Develop and implement activities to identify the occurrence of cybersecurity events.
+
+Key areas include:
+
+- **Anomalies and Events:** Detect unusual activities and security events.
+- **Continuous Monitoring:** Continuously monitor systems and networks for security events and incidents.
+- **Detection Processes:** Develop processes for timely identification and escalation of security incidents.
+- **Logging and Monitoring:** Use logging and monitoring technologies to detect unauthorized access.
+
+### Respond
+
+Develop and implement activities to contain the impact of a detected cybersecurity incident.
+
+Key areas include:
+
+- **Incident Response Planning:** Establish plans for handling cybersecurity incidents.
+- **Communications:** Coordinate communication with internal and external stakeholders.
+- **Analysis:** Investigate incidents and determine their scope and impact.
+- **Mitigation:** Take action to contain and reduce the impact of incidents.
+- **Documentation and Improvement:** Document incidents and lessons learned to improve future response.
+
+### Recover
+
+Develop and implement activities to restore systems and services after a cybersecurity incident.
+
+Key areas include:
+
+- **Recovery Planning:** Develop plans for restoring systems and data.
+- **Improvements:** Apply lessons learned to improve recovery capabilities.
+- **Communications:** Coordinate recovery communications with stakeholders.
+- **Documentation:** Document the recovery process and update future plans.

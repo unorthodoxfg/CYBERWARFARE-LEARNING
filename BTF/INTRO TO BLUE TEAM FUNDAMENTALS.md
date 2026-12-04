@@ -3,54 +3,59 @@ type: BTF
 ---
 
 # INTRO TO BLUE TEAM FUNDAMENTALS
-Next room: [[CYBER DEFENSE.md]] 
-s
 
-**IMPORTANCE OF BLUE TEAM**\
-Bluteam cybersecurity have been designed in a way user can easily understand the cyber defense operation on their day to day basics.
+Next room: [[CYBER DEFENSE.md]]
 
-**TABLE OF CONTENT**
+## Importance of Blue Team
 
-Module 1: Introduction\
-1.intro to cyber defense\
-2.important of cyber defense\
-3.red x purple x blue teaming\
-4.roles and responsibility of cyber defense\
-5.cyber security framework
+Blue teams focus on protecting an organization's systems and networks through cybersecurity monitoring, defense, detection, and incident response. These operations help users understand and apply cyber defense practices in everyday security work.
 
-Module 2: Intro to Cyber Operations\
-1.general view of SOC\
-2.working behavior of SOC\
-3.Dedicated vs Virtual SOC
+## Table of Contents
 
-Module 3: Foundation of Cyberthreat Analysis\
-1.general view of CTI\
-2.cyberthreat landscape\
-3.common source of cti\
-4.introduction to Threat Intel Portal\
-5.IOC vs IOA\
-6.Pain of Pyramid
+### Module 1: Introduction
 
-Module 4: Proactive Cyber Threat Hunting\
-1.General view of CTH\
-2.Roles & Working CTH\
-3.Proactive and Reactive Approach\
-4.Foundational overview about MITRE ATTACK framework\
-5.Cyber Kill Chain
+1. Introduction to cyber defense
+2. Importance of cyber defense
+3. Red, blue, and purple teaming
+4. Roles and responsibilities in cyber defense
+5. Cybersecurity frameworks
 
-Module 5 : Incident Response Strategies and Techniques\
-1.General overview of IR\
-2.Key components of IR\
-3.Working of IR\
-4.IR lifecycle\
+### Module 2: Introduction to Cyber Operations
 
-Module 6 : Unveiling the Secrets of Digital Investigations\
-1.General overview of digital forensic\
-2.Post incident analysis\
-3.working of digital forensics\
-4.Evidence of collection methodology
+1. Overview of a Security Operations Center (SOC)
+2. SOC operations and responsibilities
+3. Dedicated SOC versus virtual SOC
 
-Module 7 : lab exercise
+### Module 3: Foundations of Cyber Threat Analysis
 
+1. Overview of Cyber Threat Intelligence (CTI)
+2. Cyber threat landscape
+3. Common sources of CTI
+4. Introduction to Threat Intelligence portals
+5. Indicators of Compromise (IOC) versus Indicators of Attack (IOA)
+6. Pyramid of Pain
 
+### Module 4: Proactive Cyber Threat Hunting
+
+1. Overview of Cyber Threat Hunting (CTH)
+2. Roles and operations in threat hunting
+3. Proactive and reactive approaches
+4. Overview of the MITRE ATT&CK framework
+5. Cyber Kill Chain
+
+### Module 5: Incident Response Strategies and Techniques
+
+1. Overview of Incident Response (IR)
+2. Key components of IR
+3. Incident response operations
+4. Incident response lifecycle
+
+### Module 6: Digital Investigations
+
+1. Overview of digital forensics
+2. Post-incident analysis
+3. Digital forensics operations
+4. Evidence collection methodology
+
+### Module 7: Lab Exercise
 
