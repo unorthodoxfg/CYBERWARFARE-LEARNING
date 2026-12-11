@@ -91,4 +91,22 @@ Next room: [[CYBERTHREAT - INT.md]]
 -  integration with existing system
 -  limited visibility and control
 
+## TOOL AND TECHNOLOGY
+-  Tools and technology plays a crucial part in security operations & the cyber defence,
+-  technology are been classified into two major categorization software or a hardware applications
+-  these tools and technology are been used by the organizations to protect their systems, networks, and data from cyber adversaries.
+
+- firewall
+- web application firewall
+- proxy and vpn
+- IDS / VPS
+- SIEM
+- EDR 
+- SOAR
+
+## FIREWALLS
+`
+
+
+
 
